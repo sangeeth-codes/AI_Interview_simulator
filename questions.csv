@@ -1,0 +1,9 @@
+id,skill,difficulty,text,sample_answer
+py1,Python,beginner,What is a Python generator?,Generators are functions using yield to produce items lazily; useful for streaming large datasets.
+sql1,SQL,beginner,What is an INNER JOIN?,INNER JOIN returns rows that have matching values in both tables.
+ml1,Machine Learning,beginner,What is overfitting?,When a model fits training data too closely and fails to generalize to new data.
+dl1,Deep Learning,beginner,What is backpropagation?,Algorithm to compute gradients and update network weights via chain rule.
+nlp1,NLP,beginner,What is tokenization?,Splitting text into tokens for model input.
+lang1,LangChain,intermediate,What is a retriever in LangChain?,Component that fetches relevant documents from a vector store using embeddings.
+pb1,Power BI,beginner,What is DAX?,DAX is Data Analysis Expressions used for calculations in Power BI.
+mops1,MLOps,intermediate,What is CI/CD for ML?,CI/CD for ML automates testing/validation and deployment of models.
